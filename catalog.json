@@ -272,5 +272,6 @@
     }
   ],
   "launcher_update": {},
-  "matrix_mode": true
+  "matrix_mode": true,
+  "protection_mode": true
 }
