@@ -271,5 +271,6 @@
       "sha256": "90c92d71830e15fffb0a623cde9c059aa2c0a1bf69575022a3ba75c2b12dffd8"
     }
   ],
-  "launcher_update": {}
+  "launcher_update": {},
+  "matrix_mode": true
 }
