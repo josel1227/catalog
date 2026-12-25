@@ -271,5 +271,9 @@
       "sha256": "90c92d71830e15fffb0a623cde9c059aa2c0a1bf69575022a3ba75c2b12dffd8"
     }
   ],
-  "launcher_update": {}
+  "launcher_update": {
+    "version": "1.2.2",
+    "url": "https://github.com/josel1227/catalog/releases/download/v121test/Nexaris_Launcher_Setup.exe",
+    "sha256": "ea734aee54ef826e7891e9c680b6ba9ea331583df32582963fb13df718ed4f10"
+  }
 }
