@@ -43,45 +43,6 @@
       "image": ""
     },
     {
-      "name": "DD-Wheel Physics ATS (External)",
-      "game": "ATS",
-      "version": "1.62",
-      "game_version": "1.59-1.62",
-      "category": "Fisicas",
-      "description": "Fisicas para volantes Direct Drive. Autor: gl00ria (enlace oficial del foro SCS).",
-      "url": "https://modsfire.com/f6MQ5H1951bs3kb",
-      "file": "dd_wheel_physics.scs",
-      "sha256": "a2b43f45cb5dabedef89f63bfbc3081d931942816be1784ca8ae74965f39d48e",
-      "local_path": "",
-      "image": ""
-    },
-    {
-      "name": "DD-Wheel Physics ATS (FFB Only)",
-      "game": "ATS",
-      "version": "1.62",
-      "game_version": "1.59-1.62",
-      "category": "Fisicas",
-      "description": "Solo force feedback (force_feedback.sii), va encima en el orden. Autor: gl00ria.",
-      "url": "https://modsfire.com/zuCDA1MoesJB2Ka",
-      "file": "dd_wheel_physics_FFB_Only.scs",
-      "sha256": "2407e81f72401cf421e19622758b152dc2e625ca33d3bb03db54c17ea8ba2c59",
-      "local_path": "",
-      "image": ""
-    },
-    {
-      "name": "Realistic Weather System ATS",
-      "game": "ATS",
-      "version": "3.3",
-      "game_version": "1.62",
-      "category": "Clima",
-      "description": "Sistema climatico realista. Autor: Lionv8 (enlace oficial ShareMods de su hilo). Probabilidad de lluvia recomendada: 22%.",
-      "url": "https://sharemods.com/byjaqfmb1zrn/Realistic_Weather_System_ATS.scs.html",
-      "file": "Realistic_Weather_System_ATS.scs",
-      "sha256": "b9248ee11fdf401e37550bfa2f7a50468be6b557fcb22eda78ac541e748fcdf3",
-      "local_path": "",
-      "image": ""
-    },
-    {
       "name": "2X Cash & XP (Drago)",
       "game": "ETS2",
       "version": "1.1.0",
@@ -93,63 +54,6 @@
       "sha256": "3d486c868dee86df583e9abb520f3316807efee639d941a550311acae5d890ec",
       "local_path": "",
       "image": ""
-    },
-    {
-      "name": "No Minimap 80%",
-      "game": "ETS2",
-      "version": "1.5.0",
-      "game_version": "1.62",
-      "category": "Interiores",
-      "description": "Minimapa reducido al 80%. Autor: namu-lee (GitHub, GPL-3.0). Elegir solo una variante No Minimap.",
-      "url": "https://github.com/namu-lee/ets2-mods/releases/download/no-minimap-80/v1.5.0/ets2-no-minimap-80.scs",
-      "file": "ets2-no-minimap-80.scs",
-      "sha256": "5a37ae0257ca025ca5d84733baeb8daec999f928827c9bc45749c62492d56051",
-      "local_path": "",
-      "image": ""
-    },
-    {
-      "name": "Google Like GPS - Trucks",
-      "game": "ETS2",
-      "version": "1.2",
-      "game_version": "1.62.*",
-      "category": "Interiores",
-      "description": "GPS estilo Google Maps en el salpicadero. Autor: SunnyTruckingETSATS (enlace oficial ModsFire de su hilo).",
-      "url": "https://modsfire.com/MNqlg1xU09WiS06",
-      "file": "RealGoogleMaps.scs",
-      "sha256": "288fbb850ad0b69dd98c4c7bd71770ddcbed1e9d28082cb5aeb720694de360c4",
-      "local_path": "",
-      "image": ""
-    },
-    {
-      "name": "Google Like GPS - Coaches",
-      "game": "ETS2",
-      "version": "1.3",
-      "game_version": "1.62.*",
-      "category": "Interiores",
-      "description": "GPS estilo Google Maps para camiones y autocares. Autor: SunnyTruckingETSATS.",
-      "url": "https://modsfire.com/Y15up235hq8TkL5",
-      "file": "RealGoogleMaps.scs",
-      "sha256": "f726139ddf4e724a3285fe9d1d20bd5300a16b72c5228261dc1b1451211c41b8",
-      "local_path": "",
-      "image": ""
-    },
-    {
-      "name": "Better Raindrops ETS2",
-      "game": "ETS2",
-      "category": "Clima",
-      "url": "https://modsfire.com/h363oqn9qQFEe02",
-      "file": "better_raindrops_v2.1.23.zip",
-      "files": [
-        "br_v2.1.23_ets2.scs",
-        "br_v2.1.23_is.scs"
-      ],
-      "version": "2.1.23",
-      "game_version": "1.62",
-      "image": "",
-      "local_path": "",
-      "description": "Gotas de lluvia realistas. Autor: Avelium. Se instala la version ETS2 + Interior Soundproofing.",
-      "slot": "",
-      "sha256": "90c92d71830e15fffb0a623cde9c059aa2c0a1bf69575022a3ba75c2b12dffd8"
     }
   ],
   "launcher_update": {},
